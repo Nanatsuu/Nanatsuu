@@ -19,13 +19,6 @@ Applying to the Master's programme at the University of Oulu.
 - **Statistics:** Coursework in R, including z-score-based outlier detection.
 - Visual design background (Adobe Suite), which helps with dashboards.
 
-## Key Projects & Interests
-
-### **📊 Data Analytics & BI**
-- **Thesis Focus:** Specializing in the management and analysis of industrial raw data.
-- **Data Integrity:** Experience in outlier detection and cleaning "noisy" datasets to ensure reliable BI reporting.
-- **Toolkit:** SQL, Python, R, Power BI, and Tableau.
-
 ## Skills
 **Strong:** SQL, Python, Power BI
 **Also used:** R, Tableau, C#, JavaScript, Git
