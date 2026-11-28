@@ -1,40 +1,37 @@
 # 🌌 Welcome to my Portfolio!
 
-Hi there! I'm **Anne**, a **Business Information Systems student** at Oulu University of Applied Sciences (OAMK). I am an aspiring Data Professional and Creative Developer with a passion for turning complex data into clear insights.
+Hi I'm **Anne**, **Business Information Systems student** graduate at Oulu University of Applied Sciences (OAMK). I started in data analytics and I'm now moving towards **data engineering**:
+building the pipelines and databases that make data reliable and usable.
+Applying to the Master's programme at the University of Oulu.
 
 ---
 
-## 🔗 Professional Network (LinkedIn)
-I am actively building my career in Data Analytics and BI. Let's connect!
-👉 **[View my LinkedIn Profile](https://www.linkedin.com/in/annemanninen/)**
+## Currently
+- Building an ETL pipeline with Python and PostgreSQL using open Finnish data (Digitraffic)
+- Learning: Docker, Airflow, dbt, testing with pytest
 
 ---
+## Background
+- **Thesis:** Built an interactive Power BI report for teaching pricing
+  decisions and profitability (margin maximisation, what-if analysis,
+  break-even). Data from an SAP S/4HANA simulation was prepared with an ETL
+  process in Power Query.
+- **Statistics:** Coursework in R, including z-score-based outlier detection.
+- Visual design background (Adobe Suite), which helps with dashboards.
 
-## 🚀 Key Projects & Interests
-
-### **🎮 Game Development Project**
-- Developing a game project that combines programming logic with creative design.
-- Focus on functional mechanics, user experience, and visual storytelling.
-- Integrating C# and development tools to create interactive worlds.
+## Key Projects & Interests
 
 ### **📊 Data Analytics & BI**
 - **Thesis Focus:** Specializing in the management and analysis of industrial raw data.
 - **Data Integrity:** Experience in outlier detection and cleaning "noisy" datasets to ensure reliable BI reporting.
 - **Toolkit:** SQL, Python, R, Power BI, and Tableau.
 
-### **🎨 Creative Engineering**
-- Combining a background in visual design (Adobe Suite, Clip Studio Paint) with technical data skills.
-- Creating intuitive and high-impact dashboards that are as functional as they are visual.
+## Skills
+**Strong:** SQL, Python, Power BI
+**Also used:** R, Tableau, C#, JavaScript, Git
+**Learning:** Docker, Airflow, dbt, cloud basics
 
 ---
 
-## 🛠️ Technical Toolkit
-
-* **Languages:** SQL, C#, Python, R, JavaScript
-* **Development:** Git, GitHub Desktop
-* **Creative:** Photoshop, Illustrator, Visual Analytics
-
----
-
-## 🌟 Goals
-I thrive in environments that value functional solutions over bureaucracy and offer opportunities to solve real-world data puzzles—whether in analytics or creative development.
+## Contact
+[LinkedIn](https://www.linkedin.com/in/annemanninen/)
