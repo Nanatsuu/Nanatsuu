@@ -2,7 +2,6 @@
 
 Hi I'm **Anne**, **Business Information Systems student** graduate at Oulu University of Applied Sciences (OAMK). I started in data analytics and I'm now moving towards **data engineering**:
 building the pipelines and databases that make data reliable and usable.
-Applying to the Master's programme at the University of Oulu.
 
 ---
 
