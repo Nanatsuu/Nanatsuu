@@ -1,12 +1,12 @@
-# 🌌 Welcome to my Portfolio!
+# 🌌 Nana
 
-Hi I'm **Anne**, **Business Information Systems student** graduate at Oulu University of Applied Sciences (OAMK). I started in data analytics and I'm now moving towards **data engineering**:
+BBA Graduate in Business Information Systems | started in data analytics and now moving towards **data engineering**:
 building the pipelines and databases that make data reliable and usable.
 
 ---
 
 ## Currently
-- Building an ETL pipeline with Python and PostgreSQL using open Finnish data (Digitraffic)
+- Building an ETL pipeline with Python and PostgreSQL using simulated data
 - Learning: Docker, Airflow, dbt, testing with pytest
 
 ---
@@ -19,9 +19,9 @@ building the pipelines and databases that make data reliable and usable.
 - Visual design background (Adobe Suite), which helps with dashboards.
 
 ## Skills
-**Strong:** SQL, Python, Power BI
-**Also used:** R, Tableau, C#, JavaScript, Git
-**Learning:** Docker, Airflow, dbt, cloud basics
+**Strong:** SQL, Power BI, C#, Git
+**Also used:** R, Tableau, JavaScript
+**Learning:** Docker, Airflow, dbt, cloud basics, Python
 
 ---
 
